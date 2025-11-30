@@ -1,0 +1,172 @@
+/* ====== GENERAL RESET ====== */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+.logo-lg {
+  font-size: 16px !important;
+  white-space: nowrap;
+}
+
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;            /* start at very left edge */
+  right: 0;           /* stretch to right */
+  width: 100%;        /* force full width */
+  z-index: 1030;      /* keep above sidebar */
+  background-color: #800000 !important; /* Maroon */
+}
+
+/* Fix top header and sidebar alignment */
+/* Fix top header and sidebar alignment */
+.main-header,
+.navbar {
+  background-color: #800000 !important; /* Maroon */
+  color: #fff !important;
+  height: 50px;
+  line-height: 50px;
+  margin: 0;
+  padding: 0 15px;
+  border: none !important;
+}
+
+/* Remove the duplicate sidebar top block (Event Management box) */
+.main-sidebar .logo,
+.sidebar .logo {
+  display: none !important;
+}
+
+/* Sidebar stays black and aligned under the top bar */
+.main-sidebar {
+  background-color: #000000 !important;
+  position: fixed;
+  top: 50px; /* aligns under maroon header */
+  bottom: 0;
+  height: calc(100% - 50px);
+}
+
+.main-header .logo,
+.main-sidebar .logo {
+  background-color: #800000 !important; /* Maroon */
+  color: #fff !important;
+  height: 50px;
+  line-height: 50px;
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+  padding: 0;
+  border: none !important;
+}
+
+/* Sidebar navigation links */
+.sidebar .nav > li > a {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.sidebar .nav > li > a:hover,
+.sidebar .nav > li.active > a {
+  background-color: #800000 !important;
+  color: #ffffff !important;
+}
+
+/* Content wrapper aligned with header */
+.content-wrapper {
+  margin-top: 50px;
+  margin-left: 230px; /* sidebar width */
+  padding: 20px;
+}
+/* ====== TOP NAVBAR ====== */
+.navbar,
+.main-header .navbar {
+  background-color: #800000 !important; /* maroon */
+  color: #fff !important;
+  border: none;
+}
+
+.navbar a,
+.main-header .navbar a {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.navbar .sidebar-toggle {
+  color: #fff !important;
+}
+
+/* ====== CONTENT AREA ====== */
+.content-wrapper {
+  background-color: #ffffff; /* white background */
+  padding: 15px;
+}
+
+.content-header h1,
+h2, h3 {
+  color: #800000; /* maroon headers */
+}
+
+/* ====== BOXES / PANELS ====== */
+.box {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.box-header {
+  border-bottom: 2px solid #800000;
+  padding: 10px;
+  background: #fff;
+  color: #800000;
+  font-weight: 600;
+}
+
+/* ====== TABLES ====== */
+.table {
+  background: #fff;
+}
+
+.table th {
+  background: #800000;
+  color: #fff;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #f9f9f9;
+}
+
+/* ====== BUTTONS ====== */
+.btn-primary {
+  background-color: #800000;
+  border-color: #800000;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #a00000;
+  border-color: #a00000;
+}
+
+.btn-success {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.btn-success:hover {
+  background-color: #333;
+}
+/* Fix: prevent invisible modal overlay from blocking clicks */
+.modal-backdrop,
+.modal-backdrop.fade,
+.modal-backdrop.in {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Just in case Bootstrap sets body.modal-open (which can disable scroll) */
+body.modal-open {
+  overflow: auto !important;
+}
